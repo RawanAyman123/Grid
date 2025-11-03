@@ -1,0 +1,526 @@
+
+/* Global style css */
+
+*,
+*::after,
+*::before{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    /* background-color: black; */
+}
+img{
+    width: 100%;
+}
+
+/* stsrt global fonts */
+.montserrat{
+    font-family: "Montserrat", serif;
+}
+.open-sans{
+    font-family: "Open Sans", serif;
+}
+.arvo{
+    font-family: "Arvo", serif;
+}
+
+
+
+
+
+.parent{
+    /* height: 400vh; */
+    display: grid;
+    grid-template-areas: 
+    "phone phone paragraph paragraph"
+    "keyboard tv tv iCloud"
+    "game ibad ibad iCloud"
+    "twitter experience lastTV lastTV"
+    ;
+
+
+}
+
+
+/* child one ------------------------------ */
+.child-1{
+    background-color: #FFFFFF;
+    grid-area: phone;
+    display: flex;
+    /* height: 400px; */
+    /* position: relative; */
+    padding: 50px 0 30px 30px;
+
+    padding-right: 4%;
+    padding-left: 4%;
+    justify-content: space-around;
+}
+.child-1 .contant{
+    width: 32%;
+}
+
+.child-1 .contant h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-family: Arvo, sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+}
+.child-1 img{
+    width: 100%;
+    height: 200px;
+    /* position: absolute;
+    bottom: 0; */
+}
+.child-1 .content .p1{
+    font-weight: 700;
+    color: rgb(159, 163, 167);
+    font-size: 12px;
+    line-height: 20px;
+    margin-bottom: 10px;
+}
+
+
+.child-1 .content p{ 
+
+    margin-top: 10px;
+    font-weight: 400;
+    color: rgb(159, 163, 167);
+    font-size: 14px;
+    line-height: 26px; 
+
+}
+/* .child-1 .conten{
+    width: 50%;
+    height: 400px; ;
+    height: 100%;
+}
+.child-1 .img{
+    width: 50%;
+
+    height: 100%;
+}  */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* child two------------------------------ */
+.child-2{
+    background-color: #F7F8F9;
+    grid-area: paragraph;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 30px;
+    /* height: 400px; */
+
+}
+
+.child-2 p{
+    font-weight: 700;
+    color: #9fa3a7;
+    font-size: 12px;
+    line-height: 20px;
+
+}
+
+.child-2 h1{
+    font-weight: 400;
+    color: #333;
+    font-size: 48px;
+    line-height: 60px;
+
+}
+.child-2 a{
+    font-weight: 400;
+    color: #27b9c2;
+    font-size: 14px;
+    line-height: 26px;
+
+}
+
+
+
+
+
+
+
+/* child three */
+.child-3{
+    background-color: #F05638;
+    grid-area: keyboard;
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    text-align: center;
+
+}
+.child-3 h3{
+    font-weight: 700;
+    color: #fffbfb;
+    font-size: 22px;
+    line-height: 32px;
+}
+
+.child-3 a{
+    font-weight: 700;
+    color: #ffc80a;
+    font-size: 12px;
+    line-height: 26px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* child four------------------------------------------------------- */
+.child-4{
+    background-color: #FFFFFF;
+    grid-area: tv;
+    display: flex;
+    flex-direction: row;
+    padding: 30px;
+
+}
+.child-4 .tv1{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: start; */
+    justify-content: flex-start;
+
+}
+
+.child-4 .img-cil4 img{
+    width: 100%;
+}
+
+
+.child-4 .tv1 p{
+    font-weight: 700;
+    color: #9fa3a7;
+    font-size: 12px;
+    line-height: 20px;
+
+}
+
+
+.child-4 .tv1 h3{
+    font-weight: 400;
+    color: #333;
+    font-size: 22px;
+    line-height: 32px;
+
+}
+
+.child-4 .tv1Contant{
+    width: 50%;
+    margin-left: 30px;
+
+
+
+}
+
+.child-4 .tv1Contant p{
+    font-weight: 400;
+    color: #9fa3a7;
+    font-size: 14px;
+    line-height: 26px;
+
+}
+
+
+.child-4 .tv1Contant a{
+    font-weight: 700;
+    color: #27b9c2;
+    font-size: 12px;
+    line-height: 26px;
+    text-decoration: none;
+
+}
+
+
+
+
+
+
+/* section 5 */
+.child-5{
+    background-color: #8F76BC;
+    grid-area: iCloud;
+    padding: 30px 0;
+    text-align: center;
+    color: white;
+}
+.child-5 .img-child5{
+    background-color: #8166B0;
+    border-radius: 40%;
+    padding: 30px 0 ;
+}
+
+.img-child5 .img1{
+    width: 50%;
+}
+.img-child5 .text{
+    margin: 20px 0;
+    background-color:#8F76BC ;
+    width: fit-content;
+    justify-self: center;
+    border-radius: 5px;
+    padding: 0 5px;
+    font-weight: 700;
+    color: white;
+    font-size: 10px;
+    line-height: 23px;
+
+}
+
+.child-5 h2{
+    margin: 20px 0;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 36px;
+}
+
+.child-5 p{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    margin-bottom: 20px;
+
+
+}
+
+.child-5 a{
+    font-weight: 700;
+    color: black;
+    font-size: 12px;
+    line-height: 26px;
+    margin: 10px 0;
+    text-decoration: none;
+    font-family:  "Open Sans", sans-serif ;
+
+    
+    background-color: #FFC80A;
+    padding: 15px 20px;
+    border-radius: 30px;
+}
+
+
+
+
+
+
+
+
+
+/* child 6 */
+.child-6{
+    background-color: #F7F8F9;
+    grid-area: game;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.child-6 .img-chil6{
+    width: 70%;
+
+}
+
+.child-6 h3{
+    font-weight: 400;
+    color: #333;
+    font-size: 22px;
+    line-height: 32px;
+
+
+}
+.child-6 a{
+    text-decoration: none;
+    font-weight: 700;
+    color: #27b9c2;
+    font-size: 12px;
+    line-height: 26px;
+    margin: 20px 0;
+
+}
+
+
+
+/* child 7 */
+.child-7{
+    background-color: #93B6B7;
+    grid-area: ibad;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+}
+
+
+.child-7 .text{
+    font-weight: 700;
+    color: white;
+    font-size: 8px;
+    line-height: 20px;
+    background-color: #FA684F;
+    align-self: self-start;
+
+
+}
+
+.child-7 h3{
+    font-weight: 700;
+    color: white;
+    font-size: 22px;
+    line-height: 32px;
+}
+
+.child-7 .img-cil7{
+    background-image: url(./Grid-images/5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-size: cover;
+    background-position: center;
+    /* align-self: self-end; */
+    align-self: flex-end;
+
+}
+
+
+
+
+
+
+
+
+/*child 8  */
+.child-8{
+    background-color: #38D5F4;
+    grid-area: twitter;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+
+}
+
+
+.child-8 .cont{
+
+    background-color: #35CFED;
+    border-radius: 50%;
+    padding: 100px;
+
+
+}
+
+.child-8 .cont .img-chil8 img{
+    width: 50%;
+
+}
+
+.child-8 .cont h3{
+    font-weight: 400;
+    color: white;
+    font-size: 22px;
+    line-height: 32px;
+
+}
+
+
+
+
+
+
+
+
+
+
+/* child 9 */
+.child-9{
+    background-color: #F7F8F9;
+    grid-area: experience;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 50px;
+}
+
+.child-9 .word{
+    font-weight: 700;
+    color: white;
+    font-size: 8px;
+    line-height: 20px;
+    background-color: #7BC424;
+    padding: 0 10px;
+    border-radius: 5px;
+    margin: 30px 0;
+
+}
+.child-9 h3{
+    font-weight: 400;
+    color: black;
+    font-size: 22px;
+    line-height: 32px;
+
+}
+
+
+
+
+
+
+
+/* child 10 */
+.child-10{
+    background-color: #2C2C2C;
+    grid-area: lastTV ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.child-10 .lasttv img{
+    width: 60%;
+    
+}
+
+.child-10  .contant{
+    font-weight: 400;
+    color: white;
+    font-size: 22px;
+    line-height: 32px;
+    width: 60%;
+
+}
